@@ -1,66 +1,98 @@
-# Trinix AI - Advanced Discord Bot for Moderation, Automation & Economy
+# Trinix
 
-**Trinix AI** is an all-in-one **AI-powered Discord bot** that enhances community management through intelligent automation, adaptive moderation, and a live in-server economy system.
+<p align="center">
+  <a href="https://trinix.gg">
+    <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/user-files/08cdb68d-fd12-421b-b390-fb665adfcf41/520cb102-ee7b-40b9-acc8-85f528818786-image-1.png?v=1778374679202" alt="Trinix logo" width="96" />
+  </a>
+</p>
 
-🔗 [**Website**](https://trinix.gg) • [**Join Discord**](https://discord.gg/d6QBMP9TEn) • [**Instagram**](https://www.instagram.com/trinixai) • [**Leave us a Google review**](https://g.page/r/CRVWqO0LAjNNEAI/review) • [**Top.gg**](https://top.gg/bot/1332261384490323971)
+<p align="center">
+  <strong>Software, systems, and AI for modern teams.</strong>
+</p>
 
----
+<p align="center">
+  From developer-first APIs to community products and custom infrastructure, Trinix designs, builds, and deploys production-ready systems from frontend to backend.
+</p>
 
-## About Trinix
-
-Trinix is a next-generation **AI-driven Discord ecosystem** built for **performance, safety, and engagement**.  
-It combines autonomous moderation tools, deep economy simulations, and intelligent automation to help servers grow faster while staying secure.
-
-### Core Systems
-
-- **AI Moderation Engine**  
-  Detects harmful content, scams, and spam with adaptive scoring models and multi-layer safety rules.
-
-- **Live Report System**  
-  Automatically reviews reports, logs actions, and verifies context with transparent review tracking.
-
-- **Economy & Stock Market Simulator**  
-  A full-featured in-server economy with jobs, trading, car systems, IPOs, and auctions.
-
-- **Server Automation**  
-  Smart utilities that handle welcome flows, content cleanup, auto-role assignment, and scheduled announcements.
-
----
-
-## Vision
-
-Our goal is to create an **intelligent automation platform for online communities** empowering server owners with tools that protect, engage, and scale with them.  
-The Trinix Discord bot by Trinix AI emphasizes transparency, accountability, and adaptability in every design decision.
-
-> “Technology should enhance human connection, not replace it.”  
-> - Trinix AI Research Team
+<p align="center">
+  <a href="https://trinix.gg"><strong>Website</strong></a>
+  |
+  <a href="https://bot.trinix.gg"><strong>Trinix Bot</strong></a>
+  |
+  <a href="https://pfp.trinix.gg"><strong>Trinix PFP</strong></a>
+  |
+  <a href="mailto:sales@trinix.gg"><strong>Work With Us</strong></a>
+</p>
 
 ---
 
-## Roadmap
+## One Brand, Connected Platforms
 
-| Feature | Status | Description |
-|----------|---------|-------------|
-| **Web Dashboard** | In Development | Real-time analytics, configuration tools, and user-level moderation insights. |
-| **Multi-Platform Expansion** | Planned | Bringing Trinix’s moderation and automation to Twitch and YouTube. |
-| **Moderation Insights 2.0** | Live | Advanced detection accuracy reports and audit transparency. |
+Trinix is an engineering-led team building reliable software products, developer tools, AI integrations, and custom systems for scale. The ecosystem connects public products like Trinix Bot and Trinix PFP with the same production mindset used for client platforms, APIs, dashboards, and infrastructure.
 
----
+### What We Build
 
-## Built & Maintained By
+**Trinix Bot**  
+Community tooling for Discord servers, built around automation, moderation, engagement, and scalable server operations.
 
-**Trinix AI Research & Development Team**  
-> AI Safety • Automation • Secure Cloud Infrastructure  
-> Made with ❤️ by developers passionate about community safety and innovation.
+**Trinix PFP**  
+A fast, simple profile-picture and banner generator for creators, communities, and personal brands.
 
-📘 [https://trinix.gg](https://trinix.gg)
-💬 [Discord Server](https://discord.gg/d6QBMP9TEn) 
-🐙 [GitHub Repository](https://github.com/TrinixAI)
-📸 [Instagram @TrinixAI](https://www.instagram.com/trinixai)
+**Developer Tools and AI APIs**  
+Developer-first AI capabilities, model integrations, and API infrastructure for teams building modern applications.
+
+**Custom Systems**  
+Production-ready web apps, internal dashboards, backend services, deployment pipelines, and automation workflows tailored to real business needs.
 
 ---
 
-### Tags
-`Discord Bot`, `AI Moderation`, `Discord Economy Bot`, `Automation Tools`, `Server Management`, `AI Discord`, `Stock Market Simulation`, `Discord AI Assistant`, `Trinix AI`, `Trinix.gg`
+## Capabilities
+
+**Full-stack development**  
+Modern web apps, SaaS platforms, internal tools, and user interfaces designed for real workflows.
+
+**Backend and APIs**  
+Scalable services, database design, core business logic, and system architecture built to handle real users.
+
+**Infrastructure and deployment**  
+Server configuration, cloud setup, performance tuning, monitoring, and scaling support.
+
+**AI integration**  
+Workflow automation, model integration, inference systems, and intelligent tooling that reduces manual work.
 
 ---
+
+## Built For
+
+**Startups**  
+From product planning to launch-ready systems, Trinix helps teams move from idea to production without stopping at prototypes.
+
+**Businesses**  
+Dashboards, workflows, and internal systems that improve operations and reduce repetitive manual work.
+
+**Developers**  
+AI APIs, integrations, and platform tooling designed for production applications.
+
+**Enterprise teams**  
+Custom infrastructure, reliability-focused architecture, and dedicated engineering support for systems that need to scale securely.
+
+---
+
+## Links
+
+- Website: [trinix.gg](https://trinix.gg)
+- Bot: [bot.trinix.gg](https://bot.trinix.gg)
+- PFP: [pfp.trinix.gg](https://pfp.trinix.gg)
+- Discord: [Join the community](https://discord.gg/d6QBMP9TEn)
+- GitHub: [TrinixAI](https://github.com/TrinixAI)
+- Instagram: [@trinixai](https://www.instagram.com/trinixai)
+- Reviews: [Leave a Google review](https://g.page/r/CRVWqO0LAjNNEAI/review)
+- Top.gg: [Trinix Bot](https://top.gg/bot/1332261384490323971)
+
+---
+
+## About
+
+Trinix blends modern full-stack development with advanced AI infrastructure to create reliable systems for communities, developers, and businesses.
+
+Built by Maxie and Srdjan.
