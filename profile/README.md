@@ -88,6 +88,10 @@ Custom infrastructure, reliability-focused architecture, and dedicated engineeri
 - Instagram: [@trinixai](https://www.instagram.com/trinixai)
 - Reviews: [Leave a Google review](https://g.page/r/CRVWqO0LAjNNEAI/review)
 - Top.gg: [Trinix Bot](https://top.gg/bot/1332261384490323971)
+- Pinterest: [Trinix AI](https://www.pinterest.com/trinixai/)
+- X (former Twitter): [Trinix AI](https://x.com/Trinixai)
+- Reddit: [Trinix AI](https://www.reddit.com/user/TrinixAI/)
+- YouTube Channel: [OfficialTrinixAI](https://www.youtube.com/@OfficialTrinixAI)
 
 ---
 
